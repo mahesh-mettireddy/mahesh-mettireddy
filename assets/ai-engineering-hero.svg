@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="280" viewBox="0 0 920 280" role="img" aria-labelledby="title desc">
+<title id="title">Mahesh Babu Mettireddy — Applied AI and Forward Deployed Engineering</title>
+<desc id="desc">Dark navy banner with a softly animated agent network, connecting context, reasoning, tools and verification.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091321"/><stop offset="1" stop-color="#102a3b"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8cb9d5" stroke-opacity=".07"/></pattern>
+  <style>
+    .pulse {animation:pulse 4s ease-in-out infinite}
+    .pulse2 {animation:pulse 4s 1.3s ease-in-out infinite}
+    .pulse3 {animation:pulse 4s 2.6s ease-in-out infinite}
+    .flow {stroke-dasharray:7 13;animation:flow 9s linear infinite}
+    @keyframes pulse {0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes flow {to{stroke-dashoffset:-100}}
+    @media (prefers-reduced-motion:reduce){.pulse,.pulse2,.pulse3,.flow{animation:none}}
+  </style>
+</defs>
+<rect x="1" y="1" width="918" height="278" rx="18" fill="url(#bg)" stroke="#34516a"/>
+<rect x="1" y="1" width="918" height="278" rx="18" fill="url(#grid)"/>
+<rect x="35" y="37" width="4" height="203" rx="2" fill="url(#accent)"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="57" y="55" fill="#67e8f9" font-size="13" font-weight="600" letter-spacing="2.6">APPLIED AI  /  FORWARD DEPLOYED ENGINEERING</text>
+<text x="54" y="101" fill="#f1f5f9" font-size="34" font-weight="700">Mahesh Babu Mettireddy</text>
+<text x="57" y="138" fill="#cbd5e1" font-size="16">Building reliable AI systems for real operational workflows.</text>
+<text x="57" y="173" fill="#94a3b8" font-size="13.5">Enterprise integration  ·  Agent systems  ·  LLM evaluation</text>
+<g font-size="12" font-weight="600" fill="#c4e6f7">
+<rect x="57" y="202" width="127" height="30" rx="8" fill="#163346" stroke="#28576b"/><text x="120" y="221" text-anchor="middle">4+ yrs in fintech</text>
+<rect x="194" y="202" width="101" height="30" rx="8" fill="#163346" stroke="#28576b"/><text x="244" y="221" text-anchor="middle">Python / Java</text>
+<rect x="305" y="202" width="119" height="30" rx="8" fill="#163346" stroke="#28576b"/><text x="365" y="221" text-anchor="middle">Hyderabad, IN</text>
+</g>
+</g>
+<g fill="none" stroke="#41637c" stroke-width="1.4">
+<path d="M642 73L740 139 842 73M642 205L740 139 842 205M740 139V47M740 139V231"/>
+<path class="flow" stroke="#67e8f9" stroke-opacity=".8" d="M642 73L740 139 842 73M642 205L740 139 842 205"/>
+</g>
+<g font-family="system-ui,Arial,sans-serif" font-size="11" text-anchor="middle">
+<g><rect x="602" y="56" width="80" height="34" rx="9" fill="#122d42" stroke="#497b98"/><text x="642" y="77" fill="#d6e9f6">Context</text></g>
+<g><rect x="802" y="56" width="80" height="34" rx="9" fill="#122d42" stroke="#497b98"/><text x="842" y="77" fill="#d6e9f6">Tools</text></g>
+<g><rect x="602" y="188" width="80" height="34" rx="9" fill="#122d42" stroke="#497b98"/><text x="642" y="209" fill="#d6e9f6">Memory</text></g>
+<g><rect x="802" y="188" width="80" height="34" rx="9" fill="#122d42" stroke="#497b98"/><text x="842" y="209" fill="#d6e9f6">Verify</text></g>
+<circle class="pulse" cx="740" cy="139" r="45" fill="#67e8f9" fill-opacity=".08" stroke="#67e8f9" stroke-opacity=".45"/>
+<circle cx="740" cy="139" r="32" fill="#15384c" stroke="#67e8f9" stroke-width="1.5"/>
+<text x="740" y="135" fill="#a5f3fc" font-size="12" font-weight="700">AGENT</text><text x="740" y="150" fill="#b4d4e5" font-size="10">HARNESS</text>
+<circle class="pulse2" cx="740" cy="47" r="4" fill="#a5b4fc"/><circle class="pulse3" cx="740" cy="231" r="4" fill="#67e8f9"/>
+</g>
+</svg>
