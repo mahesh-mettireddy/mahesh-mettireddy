@@ -1,99 +1,51 @@
-<div align="center">
+# Mahesh Babu Mettireddy
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Mahesh%20Babu%20Mettireddy&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Applied%20AI%20Engineer%20%C2%B7%20Forward-Deployed%20%C2%B7%20RAG%20and%20Multi-Agent%20Systems&descAlignY=58&descSize=16" width="100%" alt="Mahesh Babu Mettireddy header" />
+**Applied AI Engineering · Enterprise Integrations · Agent Reliability**
 
-<a href="https://github.com/mahesh-mettireddy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Turning+manual+workflows+into+agentic+automations;Agents+that+cite+evidence%2C+not+just+sound+confident;Java+and+Kafka+foundations+%2B+Python+and+LLM+superpowers;Open+to+AI+Engineer+%2F+Forward+Deployed+Engineer+roles" alt="Typing animation" />
-</a>
+Hyderabad, India · [LinkedIn](https://www.linkedin.com/in/mahesh-mettireddy) · [Hugging Face](https://huggingface.co/mahesh16)
 
-<br/><br/>
+I build AI systems for operational workflows where incorrect answers, unauthorized actions and unreliable integrations have real consequences.
 
-<a href="https://www.linkedin.com/in/mahesh-mettireddy"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://huggingface.co/mahesh16"><img src="https://img.shields.io/badge/HuggingFace-mahesh16-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
-<img src="https://img.shields.io/badge/Hyderabad-India-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-<img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20%7C%20FDE%20roles-2ea043?style=for-the-badge" alt="Open to work" />
+I have 4+ years of experience in financial technology at Broadridge, spanning production engineering, backend systems, client-facing troubleshooting and internal AI automation. My focus is translating business and engineering problems into practical AI workflows that fit existing enterprise systems.
 
-</div>
+**Career focus:** Forward Deployed AI Engineer / Applied AI Engineer — customer problem discovery, system integration, evaluation, deployment and operational ownership.
 
----
+## Selected engineering projects
 
-## 👋 About
+| Project | Problem and engineering approach |
+| --- | --- |
+| **[TriagePilot PRO](https://github.com/mahesh-mettireddy/TriagePilot)** | Enterprise incident investigation. Combines logs, source code, runbooks and specialist agents to produce evidence-backed findings or abstain when evidence is insufficient. **Python · FastAPI · Google ADK · Gemini · A2A** |
+| **[FuseRail](https://github.com/mahesh-mettireddy/FuseRail)** | Safe agent operations and controlled releases. Feature-flagged tool access, circuit breakers, canary evaluation and human-approved rollout workflows. **Python · LangGraph · Flagsmith · Presidio** |
+| **[MandiVoice](https://github.com/mahesh-mettireddy/mandivoice)** | Voice-first agricultural market assistant. Uses reported market prices, local CPU inference and approval-gated trade agreements. English, Hindi and Telugu support is experimental. **Qwen · Whisper · FastAPI · SQLite · Docker** |
+| **[AIGym CodeReviewEnv](https://github.com/mahesh-mettireddy/AIGym-CodeReviewEnv)** | Reinforcement-learning evaluation environment for AI code review. Explores semantic grading, confidence-aware rewards and trajectory collection. **Python · OpenEnv · LLM evaluation** |
+| **[VayuShield AI](https://github.com/mahesh-mettireddy/vayushield-ai)** | Air-quality decision support. Separates deterministic pollutant and indoor-air calculations from LLM-generated planning, with provider failover and automated tests. **TypeScript · React · Vercel** |
+| **[FalkorTrace](https://github.com/mahesh-mettireddy/FalkorTrace)** | Graph-based software investigation. Explores multi-hop dependency retrieval, version-aware memory and fixture-based verification of software behavior. **FalkorDB · Cypher · MCP · FastAPI** |
 
-I build LLM systems that have to be **right, not just fluent**: agents that cite their evidence, verifiers that drop unsupported claims, and integrations that survive enterprise stacks.
+These are independent engineering projects and prototypes, not claims of enterprise production adoption. Benchmarks and test fixtures should be interpreted within the scope documented in each repository. I am actively strengthening deployment reproducibility, security, evaluation coverage and operational reliability.
 
-4+ years of backend engineering on financial platforms (**Java, Spring Boot, Kafka, IBM MQ, Oracle**), and the last year in an applied-AI role at **Broadridge**, working like an embedded forward-deployed engineer: teams bring manual, repetitive work, and I scope it, build the AI workflow (RAG assistants, agentic triage, dashboards), integrate it into existing systems, and hand it over.
+## Engineering approach
 
-Outside work, I build multi-agent systems at hackathons, fast, in public, and with the limitations written down.
+- **Start with the workflow:** Understand the user's problem, data sources, constraints and success criteria before selecting models or frameworks.
+- **Ground decisions in evidence:** Retrieve relevant context, verify claims against source data and abstain when the evidence is insufficient.
+- **Keep authority outside the model:** Use typed tool contracts, deterministic validation, least-privilege access and human approval for consequential actions.
+- **Evaluate before scaling:** Compare against simple baselines, test failure modes and measure accuracy, latency and cost.
+- **Design for operations:** Prioritize reproducible deployment, durable state, auditability, observability and maintainable integrations.
 
-```mermaid
-flowchart LR
-    A[Manual workflow from a team] --> B[Scope and data discovery]
-    B --> C[Retrieval, agents and tools]
-    C --> D[Verify and evaluate before shipping]
-    D --> E[Integrate with existing systems]
-    E --> F[Hand over and iterate]
-    F -.feedback.-> B
-```
+## Technical focus
 
----
+| Area | Technologies and practices |
+| --- | --- |
+| Applied AI | Agent orchestration, RAG, context engineering, structured outputs, tool calling, MCP, A2A, LLM evaluations |
+| AI frameworks and models | LangGraph, Google ADK, Gemini / Vertex AI, Amazon Bedrock, local model inference |
+| Backend and integration | Python, Java, FastAPI, Spring Boot, REST APIs, SQL, enterprise messaging |
+| Data | SQL Server, PostgreSQL, SQLite, FalkorDB, DynamoDB, Firestore |
+| Infrastructure | Docker, GitHub Actions, Jenkins, Linux, AWS, Google Cloud |
+| Reliability and security | PII handling, guardrails, human-in-the-loop workflows, incident triage, monitoring, deterministic verification |
 
-## 🚀 Featured builds (2026 hackathons)
+## Professional experience
 
-| Project | What it does | Built with |
-|:--|:--|:--|
-| 🧭 **[TriagePilot](https://github.com/mahesh-mettireddy/TriagePilot)**<br/><sub>Google Cloud AI Builder Cup 2026</sub> | Multi-agent incident analyst. Every conclusion ships with verified evidence (Git SHAs, log timestamps) or it doesn't ship. Deterministic verifier, trust gating, principled abstention, audit hash chain. **8/8 root-cause hits vs 4/8 for a single-agent baseline** on its own 8-scenario synthetic benchmark. [Live demo](https://triagepilot-ywgad5nv3a-uc.a.run.app) | `Python` `Google ADK` `Vertex AI Gemini` `A2A` `FastAPI` `Cloud Run` `Firestore` |
-| 🕸️ **[FalkorTrace](https://github.com/mahesh-mettireddy/FalkorTrace)**<br/><sub>Hackathon build</sub> | Multi-agent graph triage and "company brain": multi-hop root-cause analysis across PRDs, code, git patches, and on-call teams through parameterized Cypher. [Live demo](https://falkor-trace.vercel.app) | `Python` `FalkorDB` `MCP` `Cypher` |
-| 🥋 **[AIGym-CodeReviewEnv](https://github.com/mahesh-mettireddy/AIGym-CodeReviewEnv)**<br/><sub>Meta × Scaler OpenEnv Hackathon</sub> | RL evaluation environment that tests whether LLMs can perform senior-level code reviews. | `Python` `Meta OpenEnv` `RL evaluation` |
-| 🏥 **MediClear**<br/><sub>Google Hyderabad hackathon</sub> | Turns voice transcripts, prescription photos, and pill-bottle images into structured pre-authorization payloads for hospital systems. | `Gemini Vision` `Node.js` `Next.js` |
-| 💼 **[Wealthpilot_AI](https://github.com/mahesh-mettireddy/Wealthpilot_AI)** | AI wealth advisor: profiles risk appetite, recommends fund allocations, projects investment growth. | `Java` `Spring Boot` `Claude` `AWS` |
-| 🛒 **[Retail_Mind](https://github.com/mahesh-mettireddy/Retail_Mind)** | Inventory and demand intelligence for small retailers: stock-out prediction, expiry alerts, recommended actions. | `Java 21` `Spring Boot` `Amazon Bedrock` `AWS Lambda` |
+At Broadridge, my work connects production operations and engineering: investigating client-facing issues, working with financial systems and databases, automating repetitive operational tasks, and integrating monitoring and AI-assisted workflows into existing environments.
 
-<sub>All of these are hackathon builds. Each README states scope and known limitations, and benchmark numbers come from synthetic data I wrote myself.</sub>
+I am interested in engineering roles where I can work closely with users and technical teams, turn ambiguous operational problems into useful software, and own the implementation through evaluation and deployment.
 
----
-
-## 🧠 How I build
-
-- **Evidence over eloquence.** A claim without a verifiable source gets dropped, not polished.
-- **Evals before polish.** If I can't measure it against a baseline, I don't ship it.
-- **Abstain when unsure.** A confident wrong answer is worse than "I need more information."
-- **Integrate, don't just demo.** Real systems mean queues, databases, auth, and on-call, so I build for those from day one.
-- **Say what it can't do.** Limitations belong in the README.
-
----
-
-## 🛠️ Toolbox
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,java,spring,fastapi,kafka,redis,postgres,docker,gcp,aws,githubactions,git,ts,nextjs&perline=7" alt="Tech stack icons" />
-</p>
-
-| | |
-|:--|:--|
-| **AI / LLM** | RAG · multi-agent systems · Google ADK · A2A · MCP · Vertex AI Gemini · Claude · Amazon Bedrock · prompt design · LLM evaluation |
-| **Languages** | Python · Java · SQL · TypeScript / JavaScript |
-| **Backend** | Spring Boot · FastAPI · REST · Kafka · IBM MQ · Apache Camel · Redis |
-| **Data** | Oracle · MS SQL Server · PostgreSQL · FalkorDB (graph) · DynamoDB · Firestore |
-| **Cloud / DevOps** | GCP Cloud Run · AWS Lambda · Docker · GitHub Actions |
-
-🎓 **Certified:** Oracle Certified Foundations Associate, Agentic AI · Google Gemini for Developers · Microsoft / LinkedIn Career Essentials in Generative AI
-
----
-
-## 📬 Let's talk
-
-I'm looking for **AI Engineer** and **Forward Deployed Engineer** roles at strong product companies and startups, especially where AI has to work inside messy, real-world systems.
-
-Best way to reach me: **[LinkedIn](https://www.linkedin.com/in/mahesh-mettireddy)**.
-
-<!--
-OPTIONAL: GitHub stats. These cards depend on third-party hosts and can be rate-limited,
-so add them only if they render reliably for you.
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mahesh-mettireddy&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahesh-mettireddy&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
--->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%" alt="footer" />
+[Connect on LinkedIn](https://www.linkedin.com/in/mahesh-mettireddy)
