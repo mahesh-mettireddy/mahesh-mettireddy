@@ -1,51 +1,130 @@
-# Mahesh Babu Mettireddy
+<div align="center">
 
-**Applied AI Engineering · Enterprise Integrations · Agent Reliability**
+<img src="./assets/ai-engineering-hero.svg" width="100%" alt="Mahesh Babu Mettireddy — Applied AI and Forward Deployed Engineering. Agent network connecting context, memory, tools and verification." />
 
-Hyderabad, India · [LinkedIn](https://www.linkedin.com/in/mahesh-mettireddy) · [Hugging Face](https://huggingface.co/mahesh16)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahesh-mettireddy) [![Hugging%20Face](https://img.shields.io/badge/Hugging%20Face-Models%20%26%20Evals-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/mahesh16) ![Career focus](https://img.shields.io/badge/Focus-Forward%20Deployed%20AI-0e7490?style=flat-square)
 
-I build AI systems for operational workflows where incorrect answers, unauthorized actions and unreliable integrations have real consequences.
+</div>
 
-I have 4+ years of experience in financial technology at Broadridge, spanning production engineering, backend systems, client-facing troubleshooting and internal AI automation. My focus is translating business and engineering problems into practical AI workflows that fit existing enterprise systems.
+## From enterprise operations to applied AI
 
-**Career focus:** Forward Deployed AI Engineer / Applied AI Engineer — customer problem discovery, system integration, evaluation, deployment and operational ownership.
+I build AI systems for operational workflows where **evidence, security and reliability matter more than fluent answers**.
 
-## Selected engineering projects
+At Broadridge, I have 4+ years of financial technology experience spanning production engineering, backend systems, client-facing troubleshooting and internal AI automation. My focus is turning ambiguous user problems into integrated, evaluated and maintainable software.
 
-| Project | Problem and engineering approach |
-| --- | --- |
-| **[TriagePilot PRO](https://github.com/mahesh-mettireddy/TriagePilot)** | Enterprise incident investigation. Combines logs, source code, runbooks and specialist agents to produce evidence-backed findings or abstain when evidence is insufficient. **Python · FastAPI · Google ADK · Gemini · A2A** |
-| **[FuseRail](https://github.com/mahesh-mettireddy/FuseRail)** | Safe agent operations and controlled releases. Feature-flagged tool access, circuit breakers, canary evaluation and human-approved rollout workflows. **Python · LangGraph · Flagsmith · Presidio** |
-| **[MandiVoice](https://github.com/mahesh-mettireddy/mandivoice)** | Voice-first agricultural market assistant. Uses reported market prices, local CPU inference and approval-gated trade agreements. English, Hindi and Telugu support is experimental. **Qwen · Whisper · FastAPI · SQLite · Docker** |
-| **[AIGym CodeReviewEnv](https://github.com/mahesh-mettireddy/AIGym-CodeReviewEnv)** | Reinforcement-learning evaluation environment for AI code review. Explores semantic grading, confidence-aware rewards and trajectory collection. **Python · OpenEnv · LLM evaluation** |
-| **[VayuShield AI](https://github.com/mahesh-mettireddy/vayushield-ai)** | Air-quality decision support. Separates deterministic pollutant and indoor-air calculations from LLM-generated planning, with provider failover and automated tests. **TypeScript · React · Vercel** |
-| **[FalkorTrace](https://github.com/mahesh-mettireddy/FalkorTrace)** | Graph-based software investigation. Explores multi-hop dependency retrieval, version-aware memory and fixture-based verification of software behavior. **FalkorDB · Cypher · MCP · FastAPI** |
+## Selected work
 
-These are independent engineering projects and prototypes, not claims of enterprise production adoption. Benchmarks and test fixtures should be interpreted within the scope documented in each repository. I am actively strengthening deployment reproducibility, security, evaluation coverage and operational reliability.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Engineering approach
+### [TriagePilot PRO](https://github.com/mahesh-mettireddy/TriagePilot)
+**Enterprise incident intelligence**
 
-- **Start with the workflow:** Understand the user's problem, data sources, constraints and success criteria before selecting models or frameworks.
-- **Ground decisions in evidence:** Retrieve relevant context, verify claims against source data and abstain when the evidence is insufficient.
-- **Keep authority outside the model:** Use typed tool contracts, deterministic validation, least-privilege access and human approval for consequential actions.
-- **Evaluate before scaling:** Compare against simple baselines, test failure modes and measure accuracy, latency and cost.
-- **Design for operations:** Prioritize reproducible deployment, durable state, auditability, observability and maintainable integrations.
+Investigates incidents using logs, source code, runbooks and specialist agents. Verifies evidence and supports abstention when evidence is insufficient.
 
-## Technical focus
+`Python` · `FastAPI` · `Google ADK` · `A2A`
 
-| Area | Technologies and practices |
-| --- | --- |
-| Applied AI | Agent orchestration, RAG, context engineering, structured outputs, tool calling, MCP, A2A, LLM evaluations |
-| AI frameworks and models | LangGraph, Google ADK, Gemini / Vertex AI, Amazon Bedrock, local model inference |
-| Backend and integration | Python, Java, FastAPI, Spring Boot, REST APIs, SQL, enterprise messaging |
-| Data | SQL Server, PostgreSQL, SQLite, FalkorDB, DynamoDB, Firestore |
-| Infrastructure | Docker, GitHub Actions, Jenkins, Linux, AWS, Google Cloud |
-| Reliability and security | PII handling, guardrails, human-in-the-loop workflows, incident triage, monitoring, deterministic verification |
+</td>
+<td width="50%" valign="top">
 
-## Professional experience
+### [FuseRail](https://github.com/mahesh-mettireddy/FuseRail)
+**Agent reliability & release control**
 
-At Broadridge, my work connects production operations and engineering: investigating client-facing issues, working with financial systems and databases, automating repetitive operational tasks, and integrating monitoring and AI-assisted workflows into existing environments.
+Feature-flagged tool permissions, circuit breakers, canary evaluation and human-approved rollout workflows.
 
-I am interested in engineering roles where I can work closely with users and technical teams, turn ambiguous operational problems into useful software, and own the implementation through evaluation and deployment.
+`LangGraph` · `Flagsmith` · `Presidio`
 
-[Connect on LinkedIn](https://www.linkedin.com/in/mahesh-mettireddy)
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### [MandiVoice](https://github.com/mahesh-mettireddy/mandivoice)
+**Voice-first, local AI**
+
+Reported agricultural market prices, CPU inference and approval-gated trade agreements. Experimental English, Hindi and Telugu voice support.
+
+`Qwen` · `Whisper` · `Docker` · `FastAPI`
+
+</td>
+<td valign="top">
+
+### [AIGym CodeReviewEnv](https://github.com/mahesh-mettireddy/AIGym-CodeReviewEnv)
+**AI evaluation & reward engineering**
+
+OpenEnv environment for AI code review, semantic grading, confidence-aware rewards and trajectory collection.
+
+`Python` · `OpenEnv` · `LLM-as-a-judge`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### [FalkorTrace](https://github.com/mahesh-mettireddy/FalkorTrace)
+**Graph-based investigation**
+
+Multi-hop dependency retrieval, version-aware memory and fixture-based verification of software behavior.
+
+`FalkorDB` · `Cypher` · `MCP`
+
+</td>
+<td valign="top">
+
+### [VayuShield AI](https://github.com/mahesh-mettireddy/vayushield-ai)
+**Grounded decision support**
+
+Deterministic air-quality and indoor-air calculations, LLM-generated plans and resilient provider failover.
+
+`TypeScript` · `React` · `Vercel`
+
+</td>
+</tr>
+</table>
+
+<sub>Independent engineering prototypes, not claims of enterprise production adoption. Each project has its own scope, test fixtures and limitations. Security, evaluation and deployment maturity are ongoing engineering priorities.</sub>
+
+## How I approach forward-deployed engineering
+
+```mermaid
+flowchart LR
+    A[Discover customer workflow] --> B[Scope data and constraints]
+    B --> C[Build and integrate]
+    C --> D[Evaluate and verify]
+    D --> E[Deploy and observe]
+    E --> F[Iterate with users]
+    F -. Feedback .-> A
+```
+
+**Evidence first.** Ground findings in source data; abstain when uncertain.  
+**Models propose, code decides.** Typed tool contracts, deterministic checks and human approval for consequential actions.  
+**Measure before scaling.** Establish baselines, test failure modes and track accuracy, latency and cost.  
+**Own the integration.** Prioritize reproducibility, durable state, observability and maintainability.
+
+## Engineering toolkit
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,spring,fastapi,ts,react,postgres,docker,aws,gcp,linux,git,githubactions,jenkins&perline=7" alt="Python, Java, Spring, FastAPI, TypeScript, React, PostgreSQL, Docker, AWS, Google Cloud, Linux, Git, GitHub Actions and Jenkins" />
+
+</div>
+
+| Domain | Tools and practices |
+| :--- | :--- |
+| **Agent engineering** | LangGraph · Google ADK · MCP · A2A · structured outputs · tool calling |
+| **Retrieval & context** | RAG · hybrid retrieval · graph retrieval · context engineering |
+| **Models & evaluation** | Gemini / Vertex AI · Bedrock · local inference · LLM evaluations · reward design |
+| **Enterprise systems** | Java · Spring Boot · Python · FastAPI · REST · SQL · enterprise messaging |
+| **Data & infrastructure** | SQL Server · PostgreSQL · SQLite · FalkorDB · DynamoDB · Firestore · Docker · Jenkins |
+| **Reliability & safety** | PII handling · guardrails · approval workflows · monitoring · incident triage |
+
+---
+
+<div align="center">
+
+**Interested in Forward Deployed Engineer and Applied AI Engineer roles.**
+
+[Connect on LinkedIn](https://www.linkedin.com/in/mahesh-mettireddy) · [Explore public repositories](https://github.com/mahesh-mettireddy?tab=repositories&type=public)
+
+</div>
